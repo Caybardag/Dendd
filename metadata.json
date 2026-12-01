@@ -1,0 +1,6 @@
+{
+  "name": "YankıLab",
+  "description": "Matematiksel konuşma sentezi, koartikülasyon, akustik analiz ve öz-dinleme tabanlı etkileşimli ses ajanı laboratuvarı.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
